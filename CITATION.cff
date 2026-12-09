@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use ScholarCopilot, please cite the paper below. The preferred citation matches the README arXiv record."
+message: "If you use ScholarCopilot, please cite the COLM 2025 paper below."
 title: ScholarCopilot
 type: software
 license: MIT
@@ -27,7 +27,7 @@ authors:
   - family-names: Chen
     given-names: Wenhu
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations"
   authors:
     - family-names: Wang
@@ -50,7 +50,13 @@ preferred-citation:
       given-names: Xiang
     - family-names: Chen
       given-names: Wenhu
-  journal: "arXiv preprint arXiv:2504.00824"
+  collection-title: "Second Conference on Language Modeling (COLM 2025)"
   year: 2025
-  doi: 10.48550/arXiv.2504.00824
-  url: https://arxiv.org/abs/2504.00824
+  url: https://openreview.net/forum?id=r8nloXtluk
+  identifiers:
+    - type: doi
+      value: 10.48550/arXiv.2504.00824
+      description: "arXiv preprint DOI"
+    - type: url
+      value: https://arxiv.org/abs/2504.00824
+      description: "arXiv preprint"
